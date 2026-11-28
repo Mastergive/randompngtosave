@@ -1,19 +1,19 @@
 {
-    "last_show_name": "Detective Conan: Countdown to the unknown",
-    "show_counter": 1468,
+    "last_show_name": "Haikyuu",
+    "show_counter": 1469,
     "current_item": {
         "type": "show",
-        "path": "/home/user/shared/SP/Shows/Haikyuu (S1 570p)/EP 1 - Haikyuu.mp4",
-        "planet": "Sport",
-        "series": "Haikyuu (S1 570p)",
-        "title": "Haikyuu",
+        "path": "/home/user/shared/SP/Shows/Black Cat (S1 570p)/EP 1 - Black Cat.mp4",
+        "planet": "Action",
+        "series": "Black Cat (S1 570p)",
+        "title": "Black Cat",
         "slot_minutes": 30,
-        "duration_sec": 1463,
-        "start": "2026-11-28 23:30",
-        "time": "11:30 PM"
+        "duration_sec": 1314,
+        "start": "2026-11-29 00:00",
+        "time": "12:00 AM"
     },
     "is_space_power": true,
-    "previous_show": "Franklin and friends",
+    "previous_show": "Detective Conan: Countdown to the unknown",
     "last_adhan_date": null,
     "last_adhan_name": null
 }

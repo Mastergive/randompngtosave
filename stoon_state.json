@@ -3,14 +3,14 @@
     "show_counter": 1468,
     "current_item": {
         "type": "show",
-        "path": "/home/user/shared/SP/Shows/HxH classic (S1 570p)/EP 1 - Kanas.mp4",
-        "planet": "Adventure",
-        "series": "HxH classic (S1 570p)",
-        "title": "Al Kanas (Hunter X Hunter)",
+        "path": "/home/user/shared/SP/Shows/Haikyuu (S1 570p)/EP 1 - Haikyuu.mp4",
+        "planet": "Sport",
+        "series": "Haikyuu (S1 570p)",
+        "title": "Haikyuu",
         "slot_minutes": 30,
-        "duration_sec": 1402,
-        "start": "2026-11-28 23:00",
-        "time": "11:00 PM"
+        "duration_sec": 1463,
+        "start": "2026-11-28 23:30",
+        "time": "11:30 PM"
     },
     "is_space_power": true,
     "previous_show": "Franklin and friends",

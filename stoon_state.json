@@ -1,19 +1,19 @@
 {
-    "last_show_name": "Haikyuu",
-    "show_counter": 1469,
+    "last_show_name": "Black Cat",
+    "show_counter": 1470,
     "current_item": {
         "type": "show",
-        "path": "/home/user/shared/SP/Shows/Black Cat (S1 570p)/EP 1 - Black Cat.mp4",
-        "planet": "Action",
-        "series": "Black Cat (S1 570p)",
-        "title": "Black Cat",
+        "path": "/home/user/shared/SP/Shows/Sarab (S1 570p)/EP 1 - Sarab.mp4",
+        "planet": "Adventure",
+        "series": "Sarab (S1 570p)",
+        "title": "Sarab",
         "slot_minutes": 30,
-        "duration_sec": 1314,
-        "start": "2026-11-29 00:00",
-        "time": "12:00 AM"
+        "duration_sec": 1431,
+        "start": "2026-11-29 00:30",
+        "time": "12:30 AM"
     },
     "is_space_power": true,
-    "previous_show": "Detective Conan: Countdown to the unknown",
+    "previous_show": "Haikyuu",
     "last_adhan_date": null,
     "last_adhan_name": null
 }

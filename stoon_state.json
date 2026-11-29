@@ -1,19 +1,9 @@
 {
-    "last_show_name": "EP 1 & 2 - The fixies",
-    "show_counter": 1484,
-    "current_item": {
-        "type": "show",
-        "path": "/home/user/shared/SP/Shows/Black Cat (S1 570p)/EP 1 - Black Cat.mp4",
-        "planet": "Action",
-        "series": "Black Cat (S1 570p)",
-        "title": "Black Cat",
-        "slot_minutes": 30,
-        "duration_sec": 1314,
-        "start": "2026-11-29 13:00",
-        "time": "01:00 PM"
-    },
+    "last_show_name": "Black Cat",
+    "show_counter": 1485,
+    "current_item": null,
     "is_space_power": false,
-    "previous_show": "Detective Conan: Countdown to the unknown",
+    "previous_show": "EP 1 & 2 - The fixies",
     "last_adhan_date": null,
     "last_adhan_name": null
 }

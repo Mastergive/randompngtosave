@@ -1,20 +1,9 @@
 {
     "date": "2026-11-29",
-    "generated": "2026-11-29T08:58:26",
+    "generated": "2026-11-29T09:28:13",
     "grid_minutes": 30,
-    "revision": 64,
+    "revision": 65,
     "entries": [
-        {
-            "type": "show",
-            "path": "/home/user/shared/SP/Shows/Frank and his friends (S1 570p)/EP 1 - FAF.mp4",
-            "planet": "Bonbon",
-            "series": "Frank and his friends (S1 570p)",
-            "title": "Franklin and friends",
-            "slot_minutes": 30,
-            "duration_sec": 1323,
-            "start": "2026-11-29 09:30",
-            "time": "09:30 AM"
-        },
         {
             "type": "show",
             "path": "/home/user/shared/SP/Shows/Haikyuu (S1 570p)/EP 1 - Haikyuu.mp4",

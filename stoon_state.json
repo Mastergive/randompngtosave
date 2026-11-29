@@ -3,14 +3,14 @@
     "show_counter": 1480,
     "current_item": {
         "type": "show",
-        "path": "/home/user/shared/SP/Shows/Pink Panther (S1 570p)/EP 1 - PP.mp4",
-        "planet": "Comedy",
-        "series": "Pink Panther (S1 570p)",
-        "title": "EP 1 - PP",
+        "path": "/home/user/shared/SP/Shows/Pocoyo (S1 570p)/EP 1 - Pocoyo.mp4",
+        "planet": "Abjad",
+        "series": "Pocoyo (S1 570p)",
+        "title": "Pocoyo",
         "slot_minutes": 30,
         "duration_sec": 413,
-        "start": "2026-11-29 08:30",
-        "time": "08:30 AM"
+        "start": "2026-11-29 09:00",
+        "time": "09:00 AM"
     },
     "is_space_power": false,
     "previous_show": "Al Mokatil Nabil",

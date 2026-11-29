@@ -1,19 +1,19 @@
 {
-    "last_show_name": "Magic Kaito",
-    "show_counter": 1472,
+    "last_show_name": "One Piece",
+    "show_counter": 1473,
     "current_item": {
         "type": "show",
-        "path": "/home/user/shared/SP/Shows/One Piece (S1 570p)/EP 1 - OP.mp4",
-        "planet": "Adventure",
-        "series": "One Piece (S1 570p)",
-        "title": "One Piece",
+        "path": "/home/user/shared/SP/Shows/Cocotama (S1 570p)/EP 1 - Cocotama.mp4",
+        "planet": "Zomoroda",
+        "series": "Cocotama (S1 570p)",
+        "title": "Cocotama",
         "slot_minutes": 30,
-        "duration_sec": 1481,
-        "start": "2026-11-29 01:30",
-        "time": "01:30 AM"
+        "duration_sec": 1429,
+        "start": "2026-11-29 02:00",
+        "time": "02:00 AM"
     },
-    "is_space_power": true,
-    "previous_show": "Sarab",
+    "is_space_power": false,
+    "previous_show": "Magic Kaito",
     "last_adhan_date": null,
     "last_adhan_name": null
 }

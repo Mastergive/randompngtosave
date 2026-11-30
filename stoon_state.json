@@ -1,19 +1,19 @@
 {
-    "last_show_name": "Magic Kaito",
-    "show_counter": 1531,
+    "last_show_name": "One Piece",
+    "show_counter": 1532,
     "current_item": {
         "type": "show",
-        "path": "/home/user/shared/SP/Shows/One Piece (S1 570p)/EP 1 - OP.mp4",
-        "planet": "Adventure",
-        "series": "One Piece (S1 570p)",
-        "title": "One Piece",
+        "path": "/home/user/shared/SP/Shows/Black Cat (S1 570p)/EP 1 - Black Cat.mp4",
+        "planet": "Action",
+        "series": "Black Cat (S1 570p)",
+        "title": "Black Cat",
         "slot_minutes": 30,
-        "duration_sec": 1481,
-        "start": "2026-11-30 23:30",
-        "time": "11:30 PM"
+        "duration_sec": 1314,
+        "start": "2026-12-01 00:00",
+        "time": "12:00 AM"
     },
     "is_space_power": true,
-    "previous_show": "Franklin and friends",
+    "previous_show": "Magic Kaito",
     "last_adhan_date": null,
     "last_adhan_name": null
 }

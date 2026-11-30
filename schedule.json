@@ -1,20 +1,9 @@
 {
     "date": "2026-11-30",
-    "generated": "2026-11-30T21:58:29",
+    "generated": "2026-11-30T22:28:13",
     "grid_minutes": 30,
-    "revision": 123,
+    "revision": 124,
     "entries": [
-        {
-            "type": "show",
-            "path": "/home/user/shared/SP/Shows/Frank and his friends (S1 570p)/EP 1 - FAF.mp4",
-            "planet": "Bonbon",
-            "series": "Frank and his friends (S1 570p)",
-            "title": "Franklin and friends",
-            "slot_minutes": 30,
-            "duration_sec": 1323,
-            "start": "2026-11-30 22:30",
-            "time": "10:30 PM"
-        },
         {
             "type": "show",
             "path": "/home/user/shared/SP/Shows/Magic Kaito (S1 570p)/EP 1 - Magic Kaito.mp4",

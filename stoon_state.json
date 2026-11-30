@@ -1,19 +1,19 @@
 {
-    "last_show_name": "One Piece",
-    "show_counter": 1532,
+    "last_show_name": "Black Cat",
+    "show_counter": 1533,
     "current_item": {
         "type": "show",
-        "path": "/home/user/shared/SP/Shows/Black Cat (S1 570p)/EP 1 - Black Cat.mp4",
-        "planet": "Action",
-        "series": "Black Cat (S1 570p)",
-        "title": "Black Cat",
+        "path": "/home/user/shared/SP/Shows/HxH classic (S1 570p)/EP 1 - Kanas.mp4",
+        "planet": "Adventure",
+        "series": "HxH classic (S1 570p)",
+        "title": "Al Kanas (Hunter X Hunter)",
         "slot_minutes": 30,
-        "duration_sec": 1314,
-        "start": "2026-12-01 00:00",
-        "time": "12:00 AM"
+        "duration_sec": 1402,
+        "start": "2026-12-01 00:30",
+        "time": "12:30 AM"
     },
     "is_space_power": true,
-    "previous_show": "Magic Kaito",
+    "previous_show": "One Piece",
     "last_adhan_date": null,
     "last_adhan_name": null
 }

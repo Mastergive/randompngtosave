@@ -1,19 +1,19 @@
 {
-    "last_show_name": "Black Cat",
-    "show_counter": 1558,
+    "last_show_name": "Haikyuu",
+    "show_counter": 1559,
     "current_item": {
         "type": "show",
-        "path": "/home/user/shared/SP/Shows/Haikyuu (S1 570p)/EP 1 - Haikyuu.mp4",
-        "planet": "Sport",
-        "series": "Haikyuu (S1 570p)",
-        "title": "Haikyuu",
+        "path": "/home/user/shared/SP/Shows/Temp/Aad Al Asdika (S1 570p)/EP 1 - AAS.mp4",
+        "planet": "Adventure",
+        "series": "Temp",
+        "title": "Aad Al Asdika",
         "slot_minutes": 30,
         "duration_sec": 1463,
-        "start": "2026-12-01 19:00",
-        "time": "07:00 PM"
+        "start": "2026-12-01 19:30",
+        "time": "07:30 PM"
     },
     "is_space_power": false,
-    "previous_show": "EP 1 & 2 - The fixies",
+    "previous_show": "Black Cat",
     "last_adhan_date": null,
     "last_adhan_name": null
 }

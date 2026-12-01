@@ -1,8 +1,18 @@
 {
     "last_show_name": "Detective Conan: Countdown to the unknown",
     "show_counter": 1563,
-    "current_item": null,
-    "is_space_power": false,
+    "current_item": {
+        "type": "show",
+        "path": "/home/user/shared/SP/Shows/My hero academy (S1 570p)/EP 1 - My Hero Academy.mp4",
+        "planet": "Adventure",
+        "series": "My hero academy (S1 570p)",
+        "title": "My Hero Academy",
+        "slot_minutes": 30,
+        "duration_sec": 1368,
+        "start": "2026-12-01 23:30",
+        "time": "11:30 PM"
+    },
+    "is_space_power": true,
     "previous_show": "Iftah ya Simsim",
     "last_adhan_date": null,
     "last_adhan_name": null

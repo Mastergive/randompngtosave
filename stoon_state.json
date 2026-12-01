@@ -1,19 +1,19 @@
 {
-    "last_show_name": "Franklin and friends",
-    "show_counter": 1549,
+    "last_show_name": "EP 1 & 2 - The fixies",
+    "show_counter": 1550,
     "current_item": {
         "type": "show",
-        "path": "/home/user/shared/SP/Shows/The fixies (570p)/EP 1 & 2 - The fixies.mp4",
-        "planet": "Science",
-        "series": "The fixies (570p)",
-        "title": "EP 1 & 2 - The fixies",
+        "path": "/home/user/shared/SP/Shows/Mokatil Al Nabil (S1 570p)/EP 1 - MAN.mp4",
+        "planet": "Action",
+        "series": "Mokatil Al Nabil (S1 570p)",
+        "title": "Al Mokatil Nabil",
         "slot_minutes": 30,
-        "duration_sec": 661,
-        "start": "2026-12-01 12:00",
-        "time": "12:00 PM"
+        "duration_sec": 1300,
+        "start": "2026-12-01 12:30",
+        "time": "12:30 PM"
     },
     "is_space_power": false,
-    "previous_show": "Detective Conan: Countdown to the unknown",
+    "previous_show": "Franklin and friends",
     "last_adhan_date": null,
     "last_adhan_name": null
 }

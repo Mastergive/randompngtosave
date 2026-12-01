@@ -1,19 +1,19 @@
 {
-    "last_show_name": "EP 1 & 2 - The fixies",
-    "show_counter": 1550,
+    "last_show_name": "Al Mokatil Nabil",
+    "show_counter": 1551,
     "current_item": {
         "type": "show",
-        "path": "/home/user/shared/SP/Shows/Mokatil Al Nabil (S1 570p)/EP 1 - MAN.mp4",
-        "planet": "Action",
-        "series": "Mokatil Al Nabil (S1 570p)",
-        "title": "Al Mokatil Nabil",
+        "path": "/home/user/shared/SP/Shows/Beybattle Burst (S1 570p)/EP 1 - BBurst.mp4",
+        "planet": "Sport",
+        "series": "Beybattle Burst (S1 570p)",
+        "title": "Beybattle Burst",
         "slot_minutes": 30,
-        "duration_sec": 1300,
-        "start": "2026-12-01 12:30",
-        "time": "12:30 PM"
+        "duration_sec": 1459,
+        "start": "2026-12-01 13:00",
+        "time": "01:00 PM"
     },
     "is_space_power": false,
-    "previous_show": "Franklin and friends",
+    "previous_show": "EP 1 & 2 - The fixies",
     "last_adhan_date": null,
     "last_adhan_name": null
 }

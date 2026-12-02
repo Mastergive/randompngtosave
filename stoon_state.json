@@ -3,14 +3,14 @@
     "show_counter": 1587,
     "current_item": {
         "type": "show",
-        "path": "/home/user/shared/SP/Shows/Pocoyo (S1 570p)/EP 1 - Pocoyo.mp4",
-        "planet": "Abjad",
-        "series": "Pocoyo (S1 570p)",
-        "title": "Pocoyo",
-        "slot_minutes": 30,
-        "duration_sec": 413,
-        "start": "2026-12-02 15:30",
-        "time": "03:30 PM"
+        "path": "/home/user/shared/SP/Shows/Movies/DetectiveConan.mp4",
+        "planet": "Movies",
+        "series": "Movies",
+        "title": "Detective Conan: Countdown to the unknown",
+        "slot_minutes": 120,
+        "duration_sec": 5970,
+        "start": "2026-12-02 16:00",
+        "time": "04:00 PM"
     },
     "is_space_power": false,
     "previous_show": "EP 1 & 2 - The fixies",

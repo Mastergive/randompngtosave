@@ -1,19 +1,19 @@
 {
-    "last_show_name": "Haikyuu",
-    "show_counter": 1583,
+    "last_show_name": "Monsuno",
+    "show_counter": 1584,
     "current_item": {
         "type": "show",
-        "path": "/home/user/shared/SP/Shows/Monsuno (S1 570p)/EP 3 - Monsuno.mp4",
-        "planet": "Action",
-        "series": "Monsuno (S1 570p)",
-        "title": "Monsuno",
+        "path": "/home/user/shared/SP/Shows/Beda Ball (S1 570p)/EP 1 - BB.mp4",
+        "planet": "Adventure",
+        "series": "Beda Ball (S1 570p)",
+        "title": "Beda Ball",
         "slot_minutes": 30,
-        "duration_sec": 1300,
-        "start": "2026-12-02 13:00",
-        "time": "01:00 PM"
+        "duration_sec": 1430,
+        "start": "2026-12-02 13:30",
+        "time": "01:30 PM"
     },
     "is_space_power": false,
-    "previous_show": "Franklin and friends",
+    "previous_show": "Haikyuu",
     "last_adhan_date": null,
     "last_adhan_name": null
 }

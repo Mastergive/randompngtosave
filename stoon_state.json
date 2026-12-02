@@ -1,19 +1,19 @@
 {
-    "last_show_name": "Black Cat",
-    "show_counter": 1567,
+    "last_show_name": "Made in Abyss",
+    "show_counter": 1568,
     "current_item": {
         "type": "show",
-        "path": "/home/user/shared/SP/Shows/Made in Abyss (S1 570p)/EP 1 - Made in Abyss.mp4",
-        "planet": "Adventure",
-        "series": "Made in Abyss (S1 570p)",
-        "title": "Made in Abyss",
+        "path": "/home/user/shared/SP/Shows/Temp/Al motahari Wahid (S1 570p)/EP 1 - AMW.mp4",
+        "planet": "Science",
+        "series": "Temp",
+        "title": "Al Motahari Wahid",
         "slot_minutes": 30,
-        "duration_sec": 1227,
-        "start": "2026-12-02 01:30",
-        "time": "01:30 AM"
+        "duration_sec": 1282,
+        "start": "2026-12-02 02:00",
+        "time": "02:00 AM"
     },
-    "is_space_power": true,
-    "previous_show": "Haikyuu",
+    "is_space_power": false,
+    "previous_show": "Black Cat",
     "last_adhan_date": null,
     "last_adhan_name": null
 }

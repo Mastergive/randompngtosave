@@ -1,19 +1,19 @@
 {
-    "last_show_name": "Naruto SD",
-    "show_counter": 1595,
+    "last_show_name": "Mia",
+    "show_counter": 1596,
     "current_item": {
         "type": "show",
-        "path": "/home/user/shared/SP/Shows/Mia (S1 570p)/EP 1 - Mia.mp4",
-        "planet": "Abjad",
-        "series": "Mia (S1 570p)",
-        "title": "Mia",
-        "slot_minutes": 30,
-        "duration_sec": 692,
-        "start": "2026-12-02 21:30",
-        "time": "09:30 PM"
+        "path": "/home/user/shared/SP/Shows/Movies/DetectiveConan.mp4",
+        "planet": "Movies",
+        "series": "Movies",
+        "title": "Detective Conan: Countdown to the unknown",
+        "slot_minutes": 120,
+        "duration_sec": 5970,
+        "start": "2026-12-02 22:00",
+        "time": "10:00 PM"
     },
     "is_space_power": false,
-    "previous_show": "Cocotama",
+    "previous_show": "Naruto SD",
     "last_adhan_date": null,
     "last_adhan_name": null
 }

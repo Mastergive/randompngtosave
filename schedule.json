@@ -1,20 +1,9 @@
 {
     "date": "2026-12-02",
-    "generated": "2026-12-02T20:28:36",
+    "generated": "2026-12-02T20:58:31",
     "grid_minutes": 30,
-    "revision": 197,
+    "revision": 198,
     "entries": [
-        {
-            "type": "show",
-            "path": "/home/user/shared/SP/Shows/Naruto SD (S1 570p)/EP1 - NarutoSD.mp4",
-            "planet": "Comedy",
-            "series": "Naruto SD (S1 570p)",
-            "title": "Naruto SD",
-            "slot_minutes": 30,
-            "duration_sec": 1311,
-            "start": "2026-12-02 21:00",
-            "time": "09:00 PM"
-        },
         {
             "type": "show",
             "path": "/home/user/shared/SP/Shows/Mia (S1 570p)/EP 1 - Mia.mp4",

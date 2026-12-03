@@ -1,20 +1,9 @@
 {
     "date": "2026-12-03",
-    "generated": "2026-12-03T14:28:36",
+    "generated": "2026-12-03T14:58:30",
     "grid_minutes": 30,
-    "revision": 225,
+    "revision": 226,
     "entries": [
-        {
-            "type": "show",
-            "path": "/home/user/shared/SP/Shows/Pink Panther (S1 570p)/EP 2 - PP.mp4",
-            "planet": "Comedy",
-            "series": "Pink Panther (S1 570p)",
-            "title": "EP 2 - PP",
-            "slot_minutes": 30,
-            "duration_sec": 384,
-            "start": "2026-12-03 15:00",
-            "time": "03:00 PM"
-        },
         {
             "type": "show",
             "path": "/home/user/shared/SP/Shows/Pocoyo (S1 570p)/EP 1 - Pocoyo.mp4",

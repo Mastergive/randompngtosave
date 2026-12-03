@@ -1,19 +1,19 @@
 {
-    "last_show_name": "Detective Conan: Countdown to the unknown",
-    "show_counter": 1604,
+    "last_show_name": "Beybattle Burst",
+    "show_counter": 1605,
     "current_item": {
         "type": "show",
-        "path": "/home/user/shared/SP/Shows/Beybattle Burst (S1 570p)/EP 1 - BBurst.mp4",
-        "planet": "Sport",
-        "series": "Beybattle Burst (S1 570p)",
-        "title": "Beybattle Burst",
+        "path": "/home/user/shared/SP/Shows/Dragon Z KAI (S1 570p)/EP 1 - DZK.mp4",
+        "planet": "Action",
+        "series": "Dragon Z KAI (S1 570p)",
+        "title": "Dragon Z KAI",
         "slot_minutes": 30,
-        "duration_sec": 1459,
-        "start": "2026-12-03 06:30",
-        "time": "06:30 AM"
+        "duration_sec": 1488,
+        "start": "2026-12-03 07:00",
+        "time": "07:00 AM"
     },
     "is_space_power": false,
-    "previous_show": "EP 1 & 2 - The fixies",
+    "previous_show": "Detective Conan: Countdown to the unknown",
     "last_adhan_date": null,
     "last_adhan_name": null
 }

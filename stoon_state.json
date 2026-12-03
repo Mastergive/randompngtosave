@@ -1,19 +1,19 @@
 {
-    "last_show_name": "Mia",
-    "show_counter": 1626,
+    "last_show_name": "EP 1 & 2 - The fixies",
+    "show_counter": 1627,
     "current_item": {
         "type": "show",
-        "path": "/home/user/shared/SP/Shows/The fixies (570p)/EP 1 & 2 - The fixies.mp4",
-        "planet": "Science",
-        "series": "The fixies (570p)",
-        "title": "EP 1 & 2 - The fixies",
-        "slot_minutes": 30,
-        "duration_sec": 661,
-        "start": "2026-12-03 22:00",
-        "time": "10:00 PM"
+        "path": "/home/user/shared/SP/Shows/Movies/DetectiveConan.mp4",
+        "planet": "Movies",
+        "series": "Movies",
+        "title": "Detective Conan: Countdown to the unknown",
+        "slot_minutes": 120,
+        "duration_sec": 5970,
+        "start": "2026-12-03 22:30",
+        "time": "10:30 PM"
     },
     "is_space_power": false,
-    "previous_show": "Naruto SD",
+    "previous_show": "Mia",
     "last_adhan_date": null,
     "last_adhan_name": null
 }

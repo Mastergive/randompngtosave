@@ -1,20 +1,9 @@
 {
     "date": "2026-12-03",
-    "generated": "2026-12-03T18:28:28",
+    "generated": "2026-12-03T18:58:39",
     "grid_minutes": 30,
-    "revision": 231,
+    "revision": 232,
     "entries": [
-        {
-            "type": "show",
-            "path": "/home/user/shared/SP/Shows/Magic Kaito (S1 570p)/EP 1 - Magic Kaito.mp4",
-            "planet": "Action",
-            "series": "Magic Kaito (S1 570p)",
-            "title": "Magic Kaito",
-            "slot_minutes": 30,
-            "duration_sec": 1323,
-            "start": "2026-12-03 19:00",
-            "time": "07:00 PM"
-        },
         {
             "type": "show",
             "path": "/home/user/shared/SP/Shows/Sokor Al Ard (S1 570p)/EP 1 - Sokor al ard.mp4",

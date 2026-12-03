@@ -1,20 +1,9 @@
 {
     "date": "2026-12-03",
-    "generated": "2026-12-03T19:28:31",
+    "generated": "2026-12-03T19:58:13",
     "grid_minutes": 30,
-    "revision": 233,
+    "revision": 234,
     "entries": [
-        {
-            "type": "show",
-            "path": "/home/user/shared/SP/Shows/Frank and his friends (S1 570p)/EP 1 - FAF.mp4",
-            "planet": "Bonbon",
-            "series": "Frank and his friends (S1 570p)",
-            "title": "Franklin and friends",
-            "slot_minutes": 30,
-            "duration_sec": 1323,
-            "start": "2026-12-03 20:00",
-            "time": "08:00 PM"
-        },
         {
             "type": "show",
             "path": "/home/user/shared/SP/Shows/Cocotama (S1 570p)/EP 1 - Cocotama.mp4",

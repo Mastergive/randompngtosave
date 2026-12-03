@@ -1,19 +1,19 @@
 {
-    "last_show_name": "Beybattle Burst",
-    "show_counter": 1613,
+    "last_show_name": "Dragon Z KAI",
+    "show_counter": 1614,
     "current_item": {
         "type": "show",
-        "path": "/home/user/shared/SP/Shows/Dragon Z KAI (S1 570p)/EP 1 - DZK.mp4",
-        "planet": "Action",
-        "series": "Dragon Z KAI (S1 570p)",
-        "title": "Dragon Z KAI",
+        "path": "/home/user/shared/SP/Shows/Tanken Driland (S1 570p)/EP 3 - DRILAND.mp4",
+        "planet": "Adventure",
+        "series": "Tanken Driland (S1 570p)",
+        "title": "Driland",
         "slot_minutes": 30,
-        "duration_sec": 1488,
-        "start": "2026-12-03 13:00",
-        "time": "01:00 PM"
+        "duration_sec": 1453,
+        "start": "2026-12-03 13:30",
+        "time": "01:30 PM"
     },
     "is_space_power": false,
-    "previous_show": "Detective Conan: Countdown to the unknown",
+    "previous_show": "Beybattle Burst",
     "last_adhan_date": null,
     "last_adhan_name": null
 }

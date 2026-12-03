@@ -1,19 +1,19 @@
 {
-    "last_show_name": "Franklin and friends",
-    "show_counter": 1601,
+    "last_show_name": "Iroka",
+    "show_counter": 1602,
     "current_item": {
         "type": "show",
-        "path": "/home/user/shared/SP/Shows/Iroka (S1 570p)/EP 1 - Iroka.mp4",
-        "planet": "Zomoroda",
-        "series": "Iroka (S1 570p)",
-        "title": "Iroka",
+        "path": "/home/user/shared/SP/Shows/Pink Panther (S1 570p)/EP 1 - PP.mp4",
+        "planet": "Comedy",
+        "series": "Pink Panther (S1 570p)",
+        "title": "EP 1 - PP",
         "slot_minutes": 30,
-        "duration_sec": 1371,
-        "start": "2026-12-03 02:30",
-        "time": "02:30 AM"
+        "duration_sec": 413,
+        "start": "2026-12-03 03:00",
+        "time": "03:00 AM"
     },
     "is_space_power": false,
-    "previous_show": "Magic Kaito",
+    "previous_show": "Franklin and friends",
     "last_adhan_date": null,
     "last_adhan_name": null
 }
